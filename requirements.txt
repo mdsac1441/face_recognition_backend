@@ -1,0 +1,20 @@
+# Core
+setuptools<81  # face_recognition_models needs pkg_resources, removed in v81+
+fastapi
+uvicorn[standard]
+pydantic-settings
+python-multipart
+
+# Face recognition
+dlib
+face_recognition
+numpy
+Pillow
+
+# Optional: distributed cache
+redis
+
+# Testing
+pytest
+pytest-asyncio
+httpx
